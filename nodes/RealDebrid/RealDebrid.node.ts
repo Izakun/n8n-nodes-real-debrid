@@ -16,7 +16,7 @@ export class RealDebrid implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Real-Debrid',
 		name: 'realDebrid',
-		icon: { light: 'file:realDebrid.svg', dark: 'file:realDebrid.svg' },
+		icon: { light: 'file:realDebrid.svg', dark: 'file:realDebrid.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + " : " + $parameter["resource"]}}',
